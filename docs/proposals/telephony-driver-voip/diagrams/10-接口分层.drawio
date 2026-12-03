@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-26T00:00:00.000Z" agent="Codex" version="22.1.0" type="device">
+  <diagram id="10-接口分层" name="10 接口分层">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="l0" value="接口分层（linx 提供 vs 调用）" style="text;html=1;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="360" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="l1" value="① 对上系统 API（linx 实现）\ncalls.* · relations.*" style="rounded=1;fillColor=#fff9c4;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="80" width="900" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="l2" value="② linx 内部：Grant · Session · AudioLock · 选 Binding" style="rounded=1;fillColor=#e8f5e9;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="180" width="900" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="l3" value="③ linx → 驱动 OpsClient（调三方 opsUrl）\nprobe dial prepare join hangup release …" style="rounded=1;fillColor=#fff3e0;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="280" width="900" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="l4" value="④ 驱动 → linx 服务端 API（linx 暴露）\nreport · incoming · oauth · relations 写" style="rounded=1;fillColor=#e3f2fd;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="380" width="900" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="l5" value="⑤ MediaHub 数据面（linx 暴露 WSS）\nPCM ↔ 驱动 Media Bridge ↔ 微信" style="rounded=1;fillColor=#fce4ec;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="480" width="900" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="l6" value="⑥ 管理面：入驻 / 审核 / binding 配置" style="rounded=1;fillColor=#eceff1;strokeColor=#666;align=left;spacingLeft=12;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="580" width="900" height="70" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

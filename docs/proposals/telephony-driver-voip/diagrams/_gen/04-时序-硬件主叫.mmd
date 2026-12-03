@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    participant H as 硬件
+    participant L as linx-os
+    participant D as 三方驱动
+    participant W as 微信
+    participant P as 手机用户
+    H->>L: dial（设备协议）
+    L->>L: grant / 占麦 / sessionId
+    L->>D: op=dial
+    D->>W: SDK call(openid)
+    D->>L: report(ringing_out) 可选
+    P->>W: 接听
+    D->>L: report(active)
+    L->>L: MediaHub.open
+    L->>H: call_active
+    D->>L: 连接 MediaHub
+    Note over H,P: 硬件⇄linx⇄MediaHub⇄驱动⇄微信⇄手机
+    H->>L: hangup
+    L->>D: op=hangup
+    L->>H: call_ended

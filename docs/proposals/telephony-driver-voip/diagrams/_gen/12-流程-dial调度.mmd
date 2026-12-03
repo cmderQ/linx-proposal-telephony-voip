@@ -1,0 +1,12 @@
+flowchart TD
+    A["calls:dial 进入"] --> B{binding 就绪?}
+    B -->|否| F["失败：session failed<br/>release lock"]
+    B -->|是| C{grant.can_call_out?}
+    C -->|否| F
+    C -->|是| D{AudioLock 占麦?}
+    D -->|否| F
+    D -->|是| E["INSERT call_session<br/>state=ringing_out"]
+    E --> G["POST opsUrl<br/>op=dial"]
+    G --> H{同步 accepted?}
+    H -->|否| F
+    H -->|是| I["返回 sessionId<br/>state=ringing_out<br/>已受理 ≠ 已接通"]

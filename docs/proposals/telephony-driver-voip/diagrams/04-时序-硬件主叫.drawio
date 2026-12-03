@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="硬件呼叫微信">
+    <mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+    <mxCell id="n" value="权威图：export/04-时序-硬件主叫.png（由 diagrams/_gen/04-时序-硬件主叫.mmd 生成）&#xa;主路径：dial → op=dial → call(openid) → report(active) → MediaHub&#xa;挂断：calls:hangup / op=hangup（方向 A 无 op=release）" style="text;html=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="40" y="40" width="720" height="80" as="geometry"/></mxCell>
+    </root></mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-26T00:00:00.000Z" agent="Codex" version="22.1.0" type="device">
+  <diagram id="11-寻址与鉴权" name="11 寻址与鉴权">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="ad0" value="寻址 + 鉴权" style="text;html=1;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="500" y="20" width="200" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="ad1" value="device_id" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ad2" value="device_driver_binding" style="rounded=1;fillColor=#e8f5e9;strokeColor=#2e7d32;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="120" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ad3" value="driver_type.ops_url" style="rounded=1;fillColor=#ffe0b2;strokeColor=#ef6c00;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="120" width="180" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ad4" value="POST ops" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="800" y="120" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="ade1" value="查" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="ad1" target="ad2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ade2" value="driver_type" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="ad2" target="ad3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ade3" value="调度" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="ad3" target="ad4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="au1" value="linx → 驱动\n短效 JWT aud=provider\n(+可选 mTLS)" style="rounded=1;fillColor=#e3f2fd;strokeColor=#1565c0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="280" width="280" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="au2" value="驱动 → linx\nclient_credentials\nscope 分离" style="rounded=1;fillColor=#fff3e0;strokeColor=#ef6c00;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="280" width="280" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="au3" value="媒体\nsession 级 media_token\n短 TTL 挂断作废" style="rounded=1;fillColor=#fce4ec;strokeColor=#ad1457;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="840" y="280" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="au4" value="scopes: telephony.report | calls.incoming | relations.write" style="rounded=1;fillColor=#fff9c4;strokeColor=#f9a825;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="420" width="560" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

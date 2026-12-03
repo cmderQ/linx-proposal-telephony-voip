@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-26T00:00:00.000Z" agent="Codex" version="22.1.0" type="device">
+  <diagram id="13-部署参考" name="13 部署参考">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="dep0" value="部署参考（逻辑位置）" style="text;html=1;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="450" y="20" width="280" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep1" value="边缘：设备接入 + MediaHub\n（靠近硬件，降时延）" style="rounded=1;fillColor=#e8f5e9;strokeColor=#2e7d32;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="280" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep2" value="中心：Relation · Session\nRegistry · 鉴权签发" style="rounded=1;fillColor=#e3f2fd;strokeColor=#1565c0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="120" width="280" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep3" value="三方 VPC：wechat_voip 驱动\nSDK 进程池 · 小程序后端" style="rounded=1;fillColor=#ffe0b2;strokeColor=#ef6c00;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="760" y="120" width="300" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep4" value="微信云：信令 + 媒体 + 用户手机" style="rounded=1;fillColor=#ffcdd2;strokeColor=#c62828;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="280" width="280" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep5" value="硬件设备集群" style="rounded=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="280" width="280" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="depe1" value="设备协议" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="dep5" target="dep1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="depe2" value="控制" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="dep1" target="dep2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="depe3" value="ops/report" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="dep2" target="dep3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="depe4" value="PCM 媒体（同区更佳）" style="edgeStyle=orthogonalEdgeStyle;dashed=1;html=1;endArrow=block;" edge="1" parent="1" source="dep1" target="dep3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="depe5" value="微信 SDK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="dep3" target="dep4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

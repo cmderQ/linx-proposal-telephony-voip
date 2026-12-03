@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-26T00:00:00.000Z" agent="Codex" version="22.1.0" type="device">
+  <diagram id="12-流程-dial调度" name="12 流程-dial调度">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="di0" value="流程图：calls:dial 内部调度" style="text;html=1;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="360" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1" value="calls:dial 进入" style="rounded=1;fillColor=#fff9c4;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="70" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2" value="binding.ready?" style="rounded=1;fillColor=#e3f2fd;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="150" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="die1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d1" target="d2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3" value="grant.can_call_out?" style="rounded=1;fillColor=#e3f2fd;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="230" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="die2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d2" target="d3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4" value="AudioLock.try_acquire?" style="rounded=1;fillColor=#e3f2fd;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="310" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="die3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d3" target="d4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5" value="INSERT call_session\nringing_out" style="rounded=1;fillColor=#e8f5e9;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="390" width="280" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="die4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d4" target="d5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6" value="POST op=dial" style="rounded=1;fillColor=#fff3e0;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="490" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="die5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d5" target="d6">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7" value="同步 accepted?\n返回 sessionId" style="rounded=1;fillColor=#c8e6c9;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="570" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="die6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="d6" target="d7">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="d8" value="失败：session failed\nrelease AudioLock" style="rounded=1;fillColor=#ffcdd2;strokeColor=#666;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="670" width="280" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="dnote" value="任一步否 → 走失败分支 d8（图中竖线主路径为成功路径）" style="rounded=1;fillColor=#ffcdd2;strokeColor=#c62828;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="300" width="320" height="60" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

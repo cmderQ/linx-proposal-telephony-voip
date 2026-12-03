@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="微信主叫-先callDevice">
+    <mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+    <mxCell id="n" value="权威图：export/05-时序-微信主叫.png（由 diagrams/_gen/05-时序-微信主叫.mmd 生成）&#xa;方向 B · 先 callDevice：callDevice→roomId → calls:incoming → op=prepare → incoming_ring&#xa;→ 硬件 accept → calls:accept → op=join → SDK join → report(active) → MediaHub&#xa;失败/结束：op=release；微信房由小程序结束" style="text;html=1;fontSize=14;" vertex="1" parent="1">
+      <mxGeometry x="40" y="40" width="780" height="100" as="geometry"/></mxCell>
+    </root></mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-03-26T00:00:00.000Z" agent="Codex" version="22.1.0" type="device">
+  <diagram id="03-角色隐喻" name="03 角色隐喻">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="r1" value="硬件 = 对讲机\n采播·按键·振铃\n只连总机" style="rounded=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="200" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="linx-os = 老板+总机\n通讯录·会话·占麦\n选接线员·发命令" style="rounded=1;fillColor=#e8f5e9;strokeColor=#2e7d32;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="360" y="200" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3" value="三方驱动 = 接线员\n微信 SDK·ops\n小程序·桥 PCM" style="rounded=1;fillColor=#ffe0b2;strokeColor=#ef6c00;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="200" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4" value="微信 = 电话网\n强提醒·插件·媒体" style="rounded=1;fillColor=#ffcdd2;strokeColor=#c62828;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="200" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="er1" value="设备协议" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="r1" target="r2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er2" value="ops/report/media" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="r2" target="r3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er3" value="官方 API/SDK" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="r3" target="r4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

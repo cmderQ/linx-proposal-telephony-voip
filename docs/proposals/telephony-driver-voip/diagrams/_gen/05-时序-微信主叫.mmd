@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    participant M as 小程序后端
+    participant W as 微信
+    participant L as linx-os
+    participant D as 三方驱动
+    participant H as 硬件
+    Note over M,H: 方向 B · 先 callDevice
+    M->>W: callDevice
+    W-->>M: roomId
+    M->>L: calls:incoming（roomId）
+    L->>L: 鉴权 / grant / 占麦
+    L->>D: op=prepare（缓存 roomId，不 join）
+    L->>H: incoming_ring
+    H->>L: accept（设备协议）
+    L->>L: calls:accept
+    L->>D: op=join
+    D->>W: SDK join(roomId)
+    D->>L: report(active)
+    L->>L: MediaHub.open
+    L->>H: call_active
+    D->>L: 连接 MediaHub
+    Note over D,L: 失败/结束：op=release（拆 SDK）；微信房由小程序结束
